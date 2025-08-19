@@ -1,0 +1,5 @@
+2025-08-19 18:27:09 | Account: 99452565 | Account Opened | Amount: 500.0
+2025-08-19 18:27:50 | Account: 99452565 | Deposit | Amount: 500.0
+2025-08-19 18:28:11 | Account: 99452565 | Withdrawal | Amount: 500.0
+2025-08-19 18:30:59 | Account: 99452565 | Transfer to 12345 | Amount: 250.0
+2025-08-19 18:30:59 | Account: 12345 | Received from 99452565 | Amount: 250.0
